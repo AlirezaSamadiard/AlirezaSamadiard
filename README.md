@@ -1,6 +1,6 @@
 ![Brains Balance — Frontend developer working with React, Next.js and Three.js](./banner.svg)
 
-## Hi, سلام 👋
+## Hi, 👋
 
 I build web interfaces in English and Persian. I like the details that change how a page feels, from the way a layout flips for right-to-left text to the moment a kitchen ticket lights up on a waiter’s screen.
 
