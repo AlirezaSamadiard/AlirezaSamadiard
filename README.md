@@ -1,24 +1,26 @@
-![Brains Balance — Frontend developer working with React, Next.js and Three.js](./banner.svg)
+<h1 align="center">Alireza Samadi</h1>
 
-## Hi, 👋
+<h3 align="center">Frontend engineer building real-time apps and interactive 3D experiences</h3>
 
-I build web interfaces in English and Persian. I like the details that change how a page feels, from the way a layout flips for right-to-left text to the moment a kitchen ticket lights up on a waiter’s screen.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=brainsbalancee&amp;color=1877ad&amp;style=flat-square&amp;label=Profile%20views" alt="Profile views">
+</p>
 
-### Three projects to explore
+<h3 align="center">🚀 Tools and technologies I use</h3>
 
-- **[Meshkī](https://github.com/brainsbalancee/abrNoc-task-)** · A restaurant prototype that keeps the waiter, kitchen, and cashier in sync with Socket.IO. [See how one order moves through the kitchen](https://github.com/brainsbalancee/abrNoc-task-/blob/main/src/lib/order-state.ts).
-- **[BrainsBalance](https://github.com/brainsbalancee/brainsbalance)** · A bilingual Next.js site with an interactive 3D scene. [Peek inside the language switcher](https://github.com/brainsbalancee/brainsbalance/blob/main/src/components/language-toggle.tsx).
-- **[3D portfolio](https://github.com/brainsbalancee/portfolio)** · My playground for combining React components, Three.js scenes, and scroll animations.
+<p align="center">
+  <img width="100%" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,vue,nuxtjs,tailwind,threejs,nodejs,prisma,git,docker&amp;perline=15&amp;theme=light" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Angular, Vue, Nuxt, Tailwind CSS, Three.js, Node.js, Prisma, Git and Docker">
+</p>
 
-<details>
-<summary>🐾 A tiny code puzzle — can you find the cat?</summary>
+<p align="center">
+  <a href="https://github.com/brainsbalancee?tab=repositories"><img width="495" src="https://streak-stats.demolab.com?user=brainsbalancee&amp;theme=react&amp;hide_border=true" alt="Alireza Samadi’s total contributions, current streak and longest streak"></a>
+</p>
 
-There’s a hidden message in [this React component](https://github.com/brainsbalancee/brainsbalance/blob/main/src/components/easter-eggs.tsx). Which two-letter property starts a seven-second countdown, and which key does the message ask you to press?
-
-<details>
-<summary>Reveal the answer</summary>
-
-Reading <code>window.bb</code> triggers a getter. Seven seconds later, the console drops a hint about the <kbd>N</kbd> key.
-
-</details>
-</details>
+<p align="center">
+  <a href="https://github.com/Platane/snk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brainsbalancee/brainsbalancee/main/snake-dark.svg">
+      <img width="100%" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/brainsbalancee/brainsbalancee/main/snake.svg">
+    </picture>
+  </a>
+</p>
