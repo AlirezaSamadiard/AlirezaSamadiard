@@ -13,14 +13,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AlirezaSamadiard?tab=repositories"><img width="495" src="https://streak-stats.demolab.com?user=AlirezaSamadiard&amp;theme=react&amp;hide_border=true" alt="Alireza Samadi’s total contributions, current streak and longest streak"></a>
+  <a href="https://brainsbalance-five.vercel.app/"><strong>Visit my website · BrainsBalance ↗</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://brainsbalance-five.vercel.app/"><img width="100%" src="./brainsbalance.jpg" alt="BrainsBalance homepage with an interactive 3D keyboard"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Platane/snk">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlirezaSamadiard/AlirezaSamadiard/main/snake-dark.svg">
-      <img width="100%" alt="Snake eating a decorative colorful grid" src="https://raw.githubusercontent.com/AlirezaSamadiard/AlirezaSamadiard/main/snake.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlirezaSamadiard/AlirezaSamadiard/main/snake-dark.svg?v=green">
+      <img width="100%" alt="Snake eating a decorative green grid" src="https://raw.githubusercontent.com/AlirezaSamadiard/AlirezaSamadiard/main/snake.svg?v=green">
     </picture>
   </a>
 </p>
