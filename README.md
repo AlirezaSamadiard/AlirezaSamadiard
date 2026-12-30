@@ -1,6 +1,6 @@
 <h1 align="center">Alireza Samadi</h1>
 
-<h3 align="center">Frontend engineer building real-time apps and interactive 3D experiences</h3>
+<h3 align="center">Full stack engineer building real-time apps and interactive 3D experiences</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AlirezaSamadiard&amp;color=1877ad&amp;style=flat-square&amp;label=Profile%20views" alt="Profile views">
