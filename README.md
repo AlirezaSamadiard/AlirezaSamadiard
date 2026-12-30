@@ -20,7 +20,7 @@
   <a href="https://github.com/Platane/snk">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlirezaSamadiard/AlirezaSamadiard/main/snake-dark.svg">
-      <img width="100%" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/AlirezaSamadiard/AlirezaSamadiard/main/snake.svg">
+      <img width="100%" alt="Snake eating a decorative colorful grid" src="https://raw.githubusercontent.com/AlirezaSamadiard/AlirezaSamadiard/main/snake.svg">
     </picture>
   </a>
 </p>
